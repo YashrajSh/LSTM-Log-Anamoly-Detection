@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hdfs_incident_runbook.md:0",
+    "source": "data\\knowledge\\hdfs_incident_runbook.md",
+    "text": "# HDFS Incident Runbook This runbook supports anomaly triage for Hadoop Distributed File System logs. ## Common signals - Repeated block receive and packet responder failures can indicate replication or transfer disruption. - NameSystem allocation, addStoredBlock, or replication imbalance patterns may point to metadata or placement issues. - Sudden bursts of errors tied to one `blk_*` identifier often represent a localized block-level incident. - Repeated failures across many block ids may indic"
+  },
+  {
+    "id": "hdfs_incident_runbook.md:1",
+    "source": "data\\knowledge\\hdfs_incident_runbook.md",
+    "text": "ate node, network, disk, or cluster-wide degradation. ## Investigation checklist 1. Identify the affected `blk_*` ids and whether the anomaly is isolated or widespread. 2. Check whether the same time window shows DataNode disconnections, packet responder failures, or checksum problems. 3. Review NameNode and DataNode health, recent restarts, and storage utilization. 4. Correlate the anomaly window with cluster maintenance, network events, or disk pressure. 5. If one node appears repeatedly in an"
+  },
+  {
+    "id": "hdfs_incident_runbook.md:2",
+    "source": "data\\knowledge\\hdfs_incident_runbook.md",
+    "text": "omalous lines, inspect that host first. ## Likely causes - DataNode instability or restart - Disk I/O bottleneck or disk failure - Replication pipeline disruption - Network partition or packet loss - NameNode metadata inconsistency ## Recommended actions - Inspect the node most frequently present in anomalous log lines. - Verify disk space, disk health, and network reachability for affected DataNodes. - Check replication status and under-replicated blocks. - Review NameNode metrics and recent ad"
+  },
+  {
+    "id": "hdfs_incident_runbook.md:3",
+    "source": "data\\knowledge\\hdfs_incident_runbook.md",
+    "text": "ministrative changes. - Escalate if anomalies span many nodes or many block ids within a short time window."
+  },
+  {
+    "id": "project_context.md:0",
+    "source": "data\\knowledge\\project_context.md",
+    "text": "# Project Context This project trains an LSTM on normal HDFS log behavior and flags deviations as anomalies. ## Detection logic - Training data contains only normal log traces. - Inference data contains both normal and anomalous traces. - The model predicts the next likely event from a sliding window of prior log events. - High cross-entropy loss indicates the observed next event does not fit learned normal behavior. ## Agent behavior When an anomaly is detected, the agent should: 1. Summarize t"
+  },
+  {
+    "id": "project_context.md:1",
+    "source": "data\\knowledge\\project_context.md",
+    "text": "he likely operational issue. 2. Mention whether the anomaly appears isolated to a block id or more widespread. 3. Suggest concrete next checks for HDFS operators. 4. Avoid claiming certainty unless the evidence is strong."
+  },
+  {
+    "id": "security_runbook.md:0",
+    "source": "data\\knowledge\\security_runbook.md",
+    "text": "# Security Runbook Repeated authentication failures from the same IP may indicate brute force attempts. Recommended actions: - Review the affected account and source IP. - Apply rate limiting or temporary IP blocking. - Inspect SSH and authentication service logs for lateral movement. - Notify the security team if the pattern persists."
+  }
+]

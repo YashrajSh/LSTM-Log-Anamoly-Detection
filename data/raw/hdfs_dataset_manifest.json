@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "train_normal_blocks": 20000,
+  "test_normal_blocks": 1000,
+  "test_anomaly_blocks": 1000,
+  "train_lines": 389168,
+  "test_lines": 36816,
+  "source_dir": "C:\\Users\\HP\\.cache\\kagglehub\\datasets\\ayenuryrr\\loghub-hdfs-hadoop-distributed-file-system-data\\versions\\3\\HDFS_v1",
+  "labels_path": "C:\\Users\\HP\\.cache\\kagglehub\\datasets\\ayenuryrr\\loghub-hdfs-hadoop-distributed-file-system-data\\versions\\3\\HDFS_v1\\preprocessed\\anomaly_label.csv",
+  "raw_log_path": "C:\\Users\\HP\\.cache\\kagglehub\\datasets\\ayenuryrr\\loghub-hdfs-hadoop-distributed-file-system-data\\versions\\3\\HDFS_v1\\HDFS.log",
+  "train_output": "data\\raw\\train_normal.log",
+  "test_output": "data\\raw\\test_mixed.log"
+}

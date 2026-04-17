@@ -1,0 +1,23 @@
+{
+  "test_lines": 36816,
+  "evaluated_windows": 36811,
+  "threshold": 6.827148219817627,
+  "accuracy": 0.5676020754665725,
+  "precision": 0.5299392415671486,
+  "recall": 0.7291018102156117,
+  "f1": 0.6137681686928247,
+  "confusion_matrix": {
+    "true_negative": 8247,
+    "false_positive": 11218,
+    "false_negative": 4699,
+    "true_positive": 12647
+  },
+  "loss_summary": {
+    "overall_mean": 14.295852113312598,
+    "normal_mean": 12.84369315615858,
+    "anomaly_mean": 15.925407866858256,
+    "overall_p95": 23.289060592651367,
+    "normal_p95": 23.017955780029297,
+    "anomaly_p95": 23.507787704467773
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "test_traces": 10000,
+  "threshold": 4.789427280426025,
+  "accuracy": 0.8011,
+  "precision": 0.9867442612350469,
+  "recall": 0.6104,
+  "f1": 0.7542320523909551,
+  "confusion_matrix": {
+    "true_negative": 4959,
+    "false_positive": 41,
+    "false_negative": 1948,
+    "true_positive": 3052
+  },
+  "score_summary": {
+    "normal_mean": 0.9141335102857207,
+    "anomaly_mean": 6.646879867234826,
+    "normal_p95": 2.68809175491333,
+    "anomaly_p95": 15.56922721862793
+  }
+}
